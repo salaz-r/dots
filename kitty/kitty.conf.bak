@@ -1,0 +1,54 @@
+#fonts
+
+font_family hack
+bold_font auto
+italic_font auto
+bold_italic_font auto
+
+font_size 11
+
+#cursor
+
+cursor_shape underline
+cursor_shape_unfocused unchanged
+cursor_stop_blinking 0
+
+#scrollback
+
+scrollback_lines 4096
+scrollbar scrolled-and-hovered
+scrollbar_interactive yes
+scrollbar_jump_on_click yes
+scrollbar_width 0.5
+scrollbar_handle_opacity 0.2
+scrollbar_radius 0
+scrollbar_gap 0
+scrollbar_min_handle_height 1
+scrollbar_hitbox_expansion 0
+scollbar_track_opacity 0
+scrollbar_track_hover_opacity 0.1
+# scrollbar_handle_color foreground
+
+#mouse
+mouse_hide_wait 1.0
+strip_trialing_spaces smart
+click_interval 0.2
+
+#performance tuning
+repaint_delay 6
+input_delay 1
+sync_to_monitor yes
+
+
+
+#color scheme
+# foreground #ffffff
+# background #000000
+background_opacity 0.8
+background_blur 8
+
+
+# BEGIN_KITTY_THEME
+# Catppuccin-Mocha
+include current-theme.conf
+# END_KITTY_THEME

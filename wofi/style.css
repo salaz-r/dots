@@ -1,0 +1,75 @@
+@define-color Crust #11111b;
+@define-color Mantle alpha(#181825, 0.60);
+@define-color Base alpha(#1e1e2e, 0.40);
+
+@define-color Surface0 alpha(#313244, 0.90);
+@define-color Surface1 alpha(#45475a, 0.90);
+@define-color Surface2 alpha(#585b70, 0.90);
+
+@define-color Overlay0 alpha(#6c7086, 0.90);
+@define-color Overlay1 alpha(#7f849c, 0.90);
+@define-color Overlay2 alpha(#9399b2, 0.90);
+
+@define-color Subtext0 #a6adc8;
+@define-color Subtext1 #bac2de;
+
+@define-color Text alpha(#cdd6f4, 0.9);
+
+@define-color Lavander #b4befe;
+@define-color Blue #89b4fa;
+@define-color Sapphire #74c7ec;
+@define-color Sky #89dceb;
+@define-color Teal #94e2d5;
+@define-color Green #a6e3a1;
+@define-color Yellow #f9e2af;
+@define-color Peach #fab387;
+@define-color Maroon #eba0ac;
+@define-color Red #f38ba8;
+@define-color Mauve #cba6f7;
+@define-color Pink #f5c2e7;
+@define-color Flamingo #f2cdcd;
+@define-color Rosewater #f5e0dc;
+
+window {
+font-family: "Hack";
+font-weight: 600;
+margin: 0px;
+border: 1px solid @Overlay0;
+border-radius: 0px;
+background-color: @Mantle;
+}
+
+#outer-box {
+margin: 4px;
+border: none;
+background-color: @Base;
+}
+
+#inner-box {
+margin: 4px;
+border: none;
+background-color: @Surface1;
+}
+
+#input {
+margin: 4px;
+border: none;
+border-radius: 0px;
+color: @Text;
+background-color: @Surface2;
+}
+
+#scroll {
+margin: 0px;
+border: none;
+}
+
+#text {
+margin: 4px;
+border: none;
+color: @Subtext1;
+}
+
+#entry:selected {
+background-color: @Surface0;
+}
